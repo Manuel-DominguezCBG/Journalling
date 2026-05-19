@@ -1,0 +1,13 @@
+# Robots policy for Cuaderno HSST
+# - La portada y los posts son indexables.
+# - El índice privado y la plantilla no se indexan.
+# Aviso: robots.txt es una sugerencia. Los buscadores serios la respetan;
+# bots maliciosos no. Por eso el índice privado también lleva
+# <meta name="robots" content="noindex"> y vive en una URL impredecible.
+
+User-agent: *
+Disallow: /diary-7715e0e6bc62/
+Disallow: /posts/_template.html
+Allow: /
+
+# Si renombras el slug privado, recuerda cambiar la línea de arriba.

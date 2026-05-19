@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<!--
+  ==========================================================
+  PÁGINA PRIVADA · ÍNDICE COMPLETO
+  ==========================================================
+  Esta página solo es accesible si conoces la URL secreta.
+  No está enlazada desde ningún sitio público.
+  No se indexa en buscadores (meta robots noindex + robots.txt).
+
+  CADA VEZ QUE PUBLIQUES UN POST NUEVO:
+   1. Añade una nueva <article class="post-card"> debajo,
+      siguiendo el formato del primero.
+   2. Mantén las más recientes arriba.
+
+  Si alguna vez crees que tu URL secreta ha sido descubierta:
+   - Renombra esta carpeta a /diary-OTRO_SLUG/
+   - Push a GitHub y Netlify la actualizará.
+   - La carpeta vieja desaparece del servidor.
+  ==========================================================
+-->
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tu cuaderno completo · privado</title>
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="googlebot" content="noindex, nofollow, noarchive" />
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">·</span>
+        <span class="brand-name" data-i18n="site.title">Cuaderno HSST</span>
+      </a>
+      <nav class="site-nav">
+        <a href="../index.html" data-i18n="nav.home">Portada pública</a>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button data-lang="es" class="active" aria-pressed="true">ES</button>
+          <button data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1 data-i18n="private.title">Tu cuaderno completo</h1>
+      <p class="lede" data-i18n="private.subtitle">
+        Página privada. Solo tú conoces esta URL. No la enlaces desde ningún sitio público.
+      </p>
+
+      <div class="private-banner">
+        <strong>⚠ Privado.</strong>
+        <span data-only="es">Cualquiera con esta URL podría ver el listado, así que no la pegues en redes, ni la añadas a marcadores que sincronices con otros dispositivos compartidos. Si crees que se ha filtrado, renombra la carpeta.</span>
+        <span data-only="en">Anyone who has this URL could see the listing, so don't post it on social media or bookmark it in synced accounts you share. If you think it's leaked, rename the folder.</span>
+      </div>
+    </section>
+
+    <section class="posts container">
+      <h2 class="section-title" data-i18n="posts.title">Todas las entradas</h2>
+
+      <article class="post-card" data-langs="es en">
+        <a href="../posts/welcome.html" class="post-card-link">
+          <div class="post-meta">
+            <span class="post-date">2026-05-19</span>
+            <span class="post-category" data-i18n="cat.diary">Diario</span>
+            <span class="post-langs">ES · EN</span>
+          </div>
+          <h3 class="post-title" data-i18n="posts.welcome.title">Por qué empiezo este cuaderno</h3>
+          <p class="post-excerpt" data-i18n="posts.welcome.excerpt">
+            Llevaba meses con las notas en el móvil, en cuadernos sueltos, en
+            mensajes a una amiga. Hoy las paso aquí, ordenadas, anónimas, y
+            con la esperanza de que sirvan a alguien más.
+          </p>
+        </a>
+      </article>
+
+      <!-- AÑADE NUEVOS POSTS COPIANDO ESTE BLOQUE ARRIBA: -->
+      <!--
+      <article class="post-card" data-langs="es en">
+        <a href="../posts/MI-POST.html" class="post-card-link">
+          <div class="post-meta">
+            <span class="post-date">YYYY-MM-DD</span>
+            <span class="post-category">Categoría</span>
+            <span class="post-langs">ES · EN</span>
+          </div>
+          <h3 class="post-title">Título del post</h3>
+          <p class="post-excerpt">Resumen corto.</p>
+        </a>
+      </article>
+      -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        <span data-i18n="footer.tagline">Un cuaderno, sin nombre, con muchas voces.</span>
+      </p>
+      <p class="small">
+        © <span id="year"></span> · <span data-i18n="footer.pseudonym">Little Shrimp</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="../assets/i18n.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cuaderno HSST — Notas de un trainee</title>
+  <meta name="description" content="Diario semi-anónimo sobre la formación HSST (Higher Specialist Scientist Training): lo bueno, lo difícil y lo que aprendo por el camino." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Cuaderno HSST" />
+  <meta property="og:description" content="Diario semi-anónimo sobre el HSST." />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="assets/style.css" />
+
+  <!-- ANALYTICS: descomenta UNA de estas líneas cuando lo tengas configurado -->
+  <!-- Cloudflare Web Analytics:
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "TU_TOKEN"}'></script>
+  -->
+  <!-- Umami Cloud:
+  <script async defer data-website-id="TU_ID" src="https://cloud.umami.is/script.js"></script>
+  -->
+  <!-- Plausible:
+  <script defer data-domain="tu-dominio.com" src="https://plausible.io/js/script.js"></script>
+  -->
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">·</span>
+        <span class="brand-name" data-i18n="site.title">Cuaderno HSST</span>
+      </a>
+
+      <nav class="site-nav">
+        <a href="index.html" data-i18n="nav.home">Inicio</a>
+        <a href="#categorias" data-i18n="nav.categories">Categorías</a>
+        <a href="#sobre" data-i18n="nav.about">Sobre</a>
+
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button data-lang="es" class="active" aria-pressed="true">ES</button>
+          <button data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1 data-i18n="hero.title">Notas desde dentro del HSST.</h1>
+      <p class="lede" data-i18n="hero.lede">
+        Diario semi-anónimo de un trainee de Higher Specialist Scientist Training.
+        Lo bueno, lo malo, lo que nadie cuenta. Sin nombres, sin filtros.
+      </p>
+      <p class="hero-note" data-i18n="hero.note">
+        Las entradas se comparten una a una. Si has llegado por un enlace concreto,
+        ese es el que tienes para leer. Gracias por estar aquí.
+      </p>
+    </section>
+
+    <section id="categorias" class="categories container">
+      <h2 class="section-title" data-i18n="categories.title">Categorías</h2>
+      <ul class="category-list">
+        <li><span class="dot diary"></span><span data-i18n="cat.diary">Diario</span></li>
+        <li><span class="dot good"></span><span data-i18n="cat.good">Experiencias buenas</span></li>
+        <li><span class="dot hard"></span><span data-i18n="cat.hard">Experiencias difíciles</span></li>
+        <li><span class="dot reflections"></span><span data-i18n="cat.reflections">Reflexiones HSST</span></li>
+        <li><span class="dot trainees"></span><span data-i18n="cat.trainees">Para futuros trainees</span></li>
+      </ul>
+    </section>
+
+    <section id="sobre" class="about container">
+      <h2 class="section-title" data-i18n="about.title">Sobre este cuaderno</h2>
+      <p data-i18n="about.body">
+        Escribo de forma semi-anónima. Si me conoces, probablemente sabrás quién hay
+        detrás. Si no me conoces, no quiero que lo averigües: lo que cuento podría ser
+        cualquier trainee del programa. Los nombres, lugares y detalles clínicos se
+        han modificado o eliminado. Las emociones, no.
+      </p>
+      <p class="disclaimer" data-i18n="about.disclaimer">
+        Este blog refleja experiencias personales reordenadas y ficcionalizadas para
+        preservar la confidencialidad. No representa la opinión de ninguna institución.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        <span data-i18n="footer.tagline">Un cuaderno, sin nombre, con muchas voces.</span>
+      </p>
+      <p class="small">
+        © <span id="year"></span> · <span data-i18n="footer.pseudonym">Little Shrimp</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/i18n.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

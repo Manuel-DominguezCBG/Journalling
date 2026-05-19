@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!--
+  ==========================================================
+  PLANTILLA DE POST · Cuaderno HSST
+  ==========================================================
+  Cómo usarla:
+  1. Copia este archivo a /posts/mi-nuevo-post.html
+  2. Cambia el <title>, la fecha, la categoría, el título y el subtítulo
+  3. Escribe en el bloque data-only="es" y/o data-only="en"
+     - Si solo escribes en un idioma, borra el otro bloque
+  4. Añade una tarjeta nueva en index.html para que aparezca en el listado
+  ==========================================================
+-->
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TÍTULO DEL POST — Cuaderno HSST</title>
+  <!-- Esta es una plantilla, no un post real: oculta a buscadores -->
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">·</span>
+        <span class="brand-name">Cuaderno HSST</span>
+      </a>
+      <nav class="site-nav">
+        <a href="../index.html">Inicio · Home</a>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button data-lang="es" class="active">ES</button>
+          <button data-lang="en">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container article-page">
+    <a href="../index.html" class="back-link" data-i18n="back.home">← Volver al inicio</a>
+
+    <!-- ============== VERSIÓN EN ESPAÑOL ============== -->
+    <div data-only="es">
+      <p class="article-meta">YYYY-MM-DD · Categoría · X min</p>
+      <h1>Título en español</h1>
+      <p class="subtitle">Subtítulo o frase de gancho.</p>
+
+      <div class="article-body">
+        <p>Primer párrafo. Empieza con una escena concreta — algo que pasó, un sitio, un momento. No con una abstracción.</p>
+
+        <h2>Sección 1</h2>
+        <p>Texto…</p>
+
+        <blockquote>Una cita o pensamiento destacado.</blockquote>
+
+        <h2>Sección 2</h2>
+        <p>Texto…</p>
+
+        <p>— <em>Little Shrimp</em></p>
+      </div>
+    </div>
+
+    <!-- ============== ENGLISH VERSION ============== -->
+    <div data-only="en">
+      <p class="article-meta">YYYY-MM-DD · Category · X min</p>
+      <h1>English title</h1>
+      <p class="subtitle">Subtitle or hook.</p>
+
+      <div class="article-body">
+        <p>First paragraph. Open with a concrete scene — something that happened, a place, a moment. Not with an abstraction.</p>
+
+        <h2>Section 1</h2>
+        <p>Body…</p>
+
+        <blockquote>A pulled quote or highlighted thought.</blockquote>
+
+        <h2>Section 2</h2>
+        <p>Body…</p>
+
+        <p>— <em>Little Shrimp</em></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footer.tagline">Un cuaderno, sin nombre, con muchas voces.</p>
+      <p class="small">© <span id="year"></span> · <span data-i18n="footer.pseudonym">Little Shrimp</span></p>
+    </div>
+  </footer>
+
+  <script src="../assets/i18n.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
