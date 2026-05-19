@@ -1,17 +1,17 @@
 /* =========================================================
-   Cuaderno HSST — diccionario de traducciones
+   Cuaderno · Bioinformática — diccionario de traducciones
    Añade aquí cualquier clave nueva que uses con data-i18n="..."
    ========================================================= */
 
 const I18N = {
   es: {
-    "site.title": "Cuaderno HSST",
+    "site.title": "Cuaderno · Bioinformática",
     "nav.home": "Inicio",
     "nav.categories": "Categorías",
     "nav.about": "Sobre",
 
-    "hero.title": "Notas desde dentro del HSST.",
-    "hero.lede": "Diario semi-anónimo de un trainee de Higher Specialist Scientist Training. Lo bueno, lo malo, lo que nadie cuenta. Sin nombres, sin filtros.",
+    "hero.title": "Desarrollo y reflexión de un bioinformático trabajando en Genómica Clínica.",
+    "hero.lede": "Diario donde escribo, de vez en cuando, sobre reflexiones, análisis y notas que me parecen interesantes.",
     "hero.note": "Las entradas se comparten una a una. Si has llegado por un enlace concreto, ese es el que tienes para leer. Gracias por estar aquí.",
 
     "posts.title": "Todas las entradas",
@@ -27,12 +27,12 @@ const I18N = {
     "cat.diary": "Diario",
     "cat.good": "Experiencias buenas",
     "cat.hard": "Experiencias difíciles",
-    "cat.reflections": "Reflexiones HSST",
+    "cat.reflections": "Reflexiones",
     "cat.trainees": "Para futuros trainees",
 
     "about.title": "Sobre este cuaderno",
-    "about.body": "Escribo de forma semi-anónima. Si me conoces, probablemente sabrás quién hay detrás. Si no me conoces, no quiero que lo averigües: lo que cuento podría ser cualquier trainee del programa. Los nombres, lugares y detalles clínicos se han modificado o eliminado. Las emociones, no.",
-    "about.disclaimer": "Este blog refleja experiencias personales reordenadas y ficcionalizadas para preservar la confidencialidad. No representa la opinión de ninguna institución.",
+    "about.body": "Trabajo en bioinformática clínica. Escribo aquí lo que aprendo, lo que me pregunto y lo que encuentro interesante del sector. Sin pretensiones.",
+    "about.disclaimer": "Las reflexiones de este blog son personales y no representan la opinión de ninguna institución.",
 
     "footer.tagline": "Un cuaderno, sin nombre, con muchas voces.",
     "footer.pseudonym": "Little Shrimp",
@@ -41,13 +41,13 @@ const I18N = {
   },
 
   en: {
-    "site.title": "The HSST Notebook",
+    "site.title": "The Bioinformatics Notebook",
     "nav.home": "Home",
     "nav.categories": "Categories",
     "nav.about": "About",
 
-    "hero.title": "Notes from inside the HSST.",
-    "hero.lede": "Semi-anonymous diary of a Higher Specialist Scientist Training trainee. The good, the bad, the things nobody talks about. No names, no filters.",
+    "hero.title": "Development and reflections of a bioinformatician in Clinical Genomics.",
+    "hero.lede": "A journal where I write, from time to time, about reflections, analyses and notes I find worth sharing.",
     "hero.note": "Entries are shared one at a time. If you arrived via a specific link, that's the one for you to read. Thank you for being here.",
 
     "posts.title": "All entries",
@@ -63,12 +63,12 @@ const I18N = {
     "cat.diary": "Diary",
     "cat.good": "Good experiences",
     "cat.hard": "Hard experiences",
-    "cat.reflections": "HSST reflections",
+    "cat.reflections": "Reflections",
     "cat.trainees": "For future trainees",
 
     "about.title": "About this notebook",
-    "about.body": "I write semi-anonymously. If you know me, you'll probably figure out who's behind this. If you don't know me, I don't want you to: what I describe could be any trainee in the programme. Names, places and clinical details have been modified or removed. The feelings have not.",
-    "about.disclaimer": "This blog reflects personal experiences reordered and fictionalised to preserve confidentiality. It does not represent the view of any institution.",
+    "about.body": "I work in clinical bioinformatics. I write here about what I learn, what I wonder about, and what I find interesting in the field. No pretensions.",
+    "about.disclaimer": "The views expressed here are personal and do not represent any institution.",
 
     "footer.tagline": "A notebook, no name, many voices.",
     "footer.pseudonym": "Little Shrimp",
